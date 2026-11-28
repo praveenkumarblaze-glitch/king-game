@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Last King: Dragon's Fall</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Nunito:wght@600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+<canvas id="c" width="960" height="540" aria-label="Game screen"></canvas>
+<div id="tools"><button id="bPause">Pause</button><button id="bMute">Sound: on</button></div>
+<div id="pad">
+<div class="l"><button data-k="left" aria-label="Move left">◀</button><button data-k="right" aria-label="Move right">▶</button></div>
+<div class="r"><button data-k="p1">🔥</button><button data-k="p2">❄️</button><button data-k="p3">⚡</button>
+<button data-k="royal">👑</button><button data-k="attack">⚔️</button><button data-k="jump">⤒</button></div>
+</div>
+<div id="ov"></div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
